@@ -185,7 +185,7 @@ public class Level4 extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 try{
-                    Intent intent = new Intent(Level4.this, GameLevels .class);
+                    Intent intent = new Intent(Level4.this, Level5.class);
                     startActivity(intent); //Старт намериния
                     finish(); //Закрыть класс
                 } catch (Exception e){

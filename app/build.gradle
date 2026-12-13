@@ -1,7 +1,7 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 28
+    compileSdk = 37
     defaultConfig {
         applicationId "spase.suchkov.quiz"
         minSdkVersion 21
@@ -16,6 +16,8 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+    namespace 'spase.suchkov.quiz'
+    compileSdkMinor = 0
 }
 
 dependencies {
